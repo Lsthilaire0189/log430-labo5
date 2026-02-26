@@ -20,7 +20,7 @@ Le type d'information envoyé dans la requête post
 ![alt text](image-1.png)
 
 ## 1.     Quelle méthode avez-vous dû modifier dans log430-labo05-payment et qu'avez-vous modifiée ? Justifiez avec un extrait de code.
-Il faut modifier la fonction update_order afin qu'elle fasse une requête put lorsque le paiement a été traité
+Il faut modifier la fonction update_order afin qu'elle fasse une requête put lorsque le paiement a été traité. 
 
 ```
 def update_order(order_id, is_paid):
