@@ -112,10 +112,13 @@ def request_payment_link(order_id, total_amount, user_id):
         "total_amount": total_amount
     }
 
-    response_from_payment_service = requests.post('url-to-api-gateway',
+    response_from_payment_service = requests.post('http://api-gateway:8080/payments-api/payments',
         json=payment_transaction,
         headers={'Content-Type': 'application/json'}
     )
+
+    data = response_from_payment_service.json() 
+    payment_id = data.get("payment_id", 0)
 
     if response_from_payment_service.ok: # if response.ok
         print(f"ID paiement: {payment_id}")
