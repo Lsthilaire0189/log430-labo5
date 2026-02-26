@@ -35,5 +35,7 @@ def update_order(order_id, is_paid):
     )
 ```
 
-## 1.    À partir de combien de requêtes par minute observez-vous les erreurs 503 ? Justifiez avec des captures d'écran de Locust.
+## 1.    À partir de combien de requêtes par secondes observez-vous les erreurs 503 ? Justifiez avec des captures d'écran de Locust.
+
+
 ## 1.    Que se passe-t-il dans le navigateur quand vous faites une requête avec un délai supérieur au timeout configuré (5 secondes) ? Quelle est l'importance du timeout dans une architecture de microservices ? Justifiez votre réponse avec des exemples pratiques.
