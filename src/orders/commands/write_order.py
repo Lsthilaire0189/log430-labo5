@@ -112,11 +112,12 @@ def request_payment_link(order_id, total_amount, user_id):
         "total_amount": total_amount
     }
 
-    # TODO: Requête à POST /payments
-    print("")
-    response_from_payment_service = {}
+    response_from_payment_service = requests.post('url-to-api-gateway',
+        json=payment_transaction,
+        headers={'Content-Type': 'application/json'}
+    )
 
-    if True: # if response.ok
+    if response_from_payment_service.ok: # if response.ok
         print(f"ID paiement: {payment_id}")
 
     return f"http://api-gateway:8080/payments-api/payments/process/{payment_id}" 
